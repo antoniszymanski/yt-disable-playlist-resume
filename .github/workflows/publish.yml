@@ -1,0 +1,34 @@
+name: publish
+
+on: workflow_dispatch
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: true
+
+      - name: Set up Node.js and pnpm
+        uses: pnpm/setup@v3
+        with:
+          version: latest
+          runtime: node@latest
+
+      - name: Build
+        run: pnpm build
+
+      - name: Move files
+        run: cp LICENSE dist
+
+      - name: Push
+        uses: casperdcl/push-dir@v1
+        with:
+          branch: dist
+          dir: dist
+          message: "build: Publish ${{ github.sha }}"

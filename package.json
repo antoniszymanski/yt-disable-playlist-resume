@@ -1,0 +1,31 @@
+{
+	"name": "yt-disable-playlist-resume",
+	"version": "1.0.0",
+	"private": true,
+	"description": "A userscript that prevents YouTube from resuming videos at their previously saved positions in playlists",
+	"license": "MPL-2.0",
+	"author": {
+		"name": "Antoni Szymański"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/antoniszymanski/yt-disable-playlist-resume"
+	},
+	"type": "module",
+	"scripts": {
+		"build": "tsc && vite build",
+		"check": "oxlint --fix",
+		"dev": "vite",
+		"format": "oxfmt",
+		"preview": "vite preview"
+	},
+	"devDependencies": {
+		"@tsconfig/strictest": "^2.0.9",
+		"oxfmt": "^0.81.0",
+		"oxlint": "^1.96.0",
+		"oxlint-tsgolint": "^7.0.2009",
+		"typescript": "^7.0.2",
+		"vite": "^8.4.1",
+		"vite-plugin-monkey": "^8.1.1"
+	}
+}
