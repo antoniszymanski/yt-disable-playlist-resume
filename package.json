@@ -3,6 +3,7 @@
 	"version": "1.0.0",
 	"private": true,
 	"description": "A userscript that prevents YouTube from resuming videos at their previously saved positions in playlists",
+	"homepage": "https://github.com/antoniszymanski/yt-disable-playlist-resume",
 	"license": "MPL-2.0",
 	"author": {
 		"name": "Antoni Szymański"
